@@ -1,0 +1,48 @@
+- .env
+- .gitignore
+- DEVELOPER_HANDOVER.md
+- README.md
+- TESTING_REPORT.md
+- package-lock.json
+- package.json
+- postcss.config.js
+- public
+  - index.html
+- server
+  - .env
+  - .env.example
+  - index.js
+- src
+  - App.js
+  - __tests__
+    - App.test.js
+    - integration
+      - UserWorkflow.test.js
+  - components
+    - AnalysisSelection.js
+    - Dashboard.js
+    - LandingPage.js
+    - PsychometricAssessment.js
+    - ReportGeneration.js
+    - ResumeUpload.js
+    - SimpleApp.js
+    - SocialAuthRedirect.js
+    - TestingComponent.js
+    - __tests__
+      - AnalysisSelection.test.js
+      - Dashboard.test.js
+      - LandingPage.test.js
+      - PsychometricAssessment.test.js
+      - ReportGeneration.test.js
+      - ResumeUpload.test.js
+  - index.css
+  - index.js
+  - services
+    - marketDataService.js
+    - premiumReportService.js
+  - utils
+    - careerPathAnalysis.js
+    - resumeParser.js
+    - testResumeParser.js
+- tailwind.config.js
+- test-resume.txt
